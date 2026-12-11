@@ -83,6 +83,9 @@ def update_user(user_id):
         return jsonify({"error": "Username or email already exists"}), 409
 
     return jsonify(user.to_dict()), 200
+@app.route("/", methods=["GET"])
+def home():
+    return jsonify({"message": "Flask + MySQL API is running", "endpoints": ["/users"]}), 200
 
 @app.route("/users/<int:user_id>", methods=["DELETE"])
 def delete_user(user_id):
