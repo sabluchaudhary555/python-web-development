@@ -1,0 +1,10 @@
+       <!DOCTYPE html>
+<html>
+<head><title>{% block title %}Base Layout{% endblock %}</title></head>
+<body>
+    {% include "navbar.html" %}
+    <div class="content">
+        {% block content %}{% endblock %}
+    </div>
+</body>
+</html>
