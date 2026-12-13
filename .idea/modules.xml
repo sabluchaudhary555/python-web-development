@@ -2,6 +2,7 @@
 <project version="4">
   <component name="ProjectModuleManager">
     <modules>
+      <module fileurl="file://$PROJECT_DIR$/../python_databases/.idea/python-databases.iml" filepath="$PROJECT_DIR$/../python_databases/.idea/python-databases.iml" />
       <module fileurl="file://$PROJECT_DIR$/.idea/python-web-development.iml" filepath="$PROJECT_DIR$/.idea/python-web-development.iml" />
     </modules>
   </component>
