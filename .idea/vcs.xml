@@ -3,5 +3,6 @@
   <component name="VcsDirectoryMappings">
     <mapping directory="" vcs="Git" />
     <mapping directory="$PROJECT_DIR$/../python_databases" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/../python_learning_journey" vcs="Git" />
   </component>
 </project>

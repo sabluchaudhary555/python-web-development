@@ -7,5 +7,6 @@
     <orderEntry type="jdk" jdkName="H:\CODE\python-web-development\.venv" jdkType="Python SDK" />
     <orderEntry type="sourceFolder" forTests="false" />
     <orderEntry type="module" module-name="python-databases" />
+    <orderEntry type="module" module-name="python-learning-journey" />
   </component>
 </module>
